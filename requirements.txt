@@ -1,0 +1,11 @@
+numpy
+scipy
+sounddevice
+soundfile
+vosk
+pyttsx3
+scikit-learn
+joblib
+transformers
+torch
+sentencepiece

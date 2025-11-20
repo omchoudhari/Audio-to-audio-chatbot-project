@@ -1,0 +1,8 @@
+Download the Vosk speech recognition model from the link below:
+
+Vosk Small English Model:
+https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip
+
+After downloading, unzip the folder and place it here:
+models/vosk-model-small-en-us-0.15/
+
